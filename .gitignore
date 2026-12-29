@@ -1,0 +1,7 @@
+.local/
+*.log
+Data/Input/
+Data/Output/
+Data/Temp/
+Exceptions_Screenshots/
+~$*
